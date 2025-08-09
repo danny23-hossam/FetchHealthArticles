@@ -1,0 +1,13 @@
+ .div{
+        display: grid;
+        grid-template-rows: 1fr 1fr 1fr;
+        grid-template-columns: 1fr 1fr 1fr;
+       
+    }
+    .carddiv{
+      transition: transform 1s ease-in-out;
+      background-color: beige;
+    }
+    .carddiv:hover{
+           transform: scale(1.05);
+    }
